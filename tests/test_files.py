@@ -1,12 +1,9 @@
 import math
-
 import numpy as np
 import pandas as pd
 import pytest
-
 from datapatch.cleaning import CleaningError
 from datapatch.files import frame_rows, json_value, read_csv, to_csv_bytes
-
 
 def test_extra_fields_are_reported_not_shifted():
     # Without care pandas would turn the first column into the index and shift
