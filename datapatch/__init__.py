@@ -5,7 +5,7 @@ from .profiling import profile_frame, quality_score
 from .recipe import apply_recipe, make_recipe, parse_recipe
 from .workspace import Workspace
 
-__version__ = "1.2.0"
+__version__ = "1.2"
 __author__ = "Swayam Shakya"
 
 __all__ = [
