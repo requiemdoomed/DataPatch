@@ -1,7 +1,6 @@
 """Flask wrapper around :mod:`datapatch.api` for running DataPatch locally."""
 
 from __future__ import annotations
-
 import io
 from pathlib import Path
 from typing import Any
