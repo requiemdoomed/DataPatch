@@ -7,19 +7,13 @@ The score is a weighted blend of four ratios, each between 0 and 1:
 * consistency  - share of text cells without stray whitespace or case/spacing variants
 * validity     - per column, 1.0 if the stored type fits the values; text columns that
                  are really numbers, dates or yes/no flags get half credit at best
-
-Outliers and rare values are reported but don't move the score, since they
-are often legitimate.
 """
 
 from __future__ import annotations
-
 import math
 import re
 from typing import Any
-
 import pandas as pd
-
 from .cleaning import (
     FALSE_WORDS,
     TRUE_WORDS,
