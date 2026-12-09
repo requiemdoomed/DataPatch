@@ -22,9 +22,7 @@ import json
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Iterable
-
 import pandas as pd
-
 from .cleaning import OPERATIONS, CleaningError, NothingToDo, apply_step, describe_operation
 
 RECIPE_VERSION = 1
