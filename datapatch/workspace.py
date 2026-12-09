@@ -1,17 +1,14 @@
 """A cleaning session: the original upload, the steps applied to it and undo/redo."""
 
 from __future__ import annotations
-
 import copy
 import threading
 import time
 import uuid
 from dataclasses import dataclass, field
 from typing import Any
-
 import numpy as np
 import pandas as pd
-
 from .cleaning import CleaningError, NothingToDo, apply_operation, apply_step, describe_operation
 from .files import json_value
 from .profiling import ColumnCache, profile_frame
