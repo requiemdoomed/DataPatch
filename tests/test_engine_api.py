@@ -1,25 +1,18 @@
-"""The framework-free API that both Flask and the in-browser engine call."""
-
 import base64
 import json
-
 import pytest
-
 from datapatch.api import DataPatchAPI
 from tests.conftest import SAMPLE
-
 
 @pytest.fixture
 def api():
     return DataPatchAPI(SAMPLE)
-
 
 def call(api, method, path, query=None, body=None, upload_path=None, filename=None):
     request = {"method": method, "path": path, "query": query or {}, "body": body}
     if filename:
         request["filename"] = filename
     return json.loads(api.handle_json(json.dumps(request), upload_path))
-
 
 def test_dispatch_routes_and_errors(api):
     assert api.dispatch("GET", "/api/health").body["status"] == "ok"
