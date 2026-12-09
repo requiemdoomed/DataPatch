@@ -3,7 +3,6 @@ import pytest
 from datapatch.cleaning import CleaningError
 from datapatch.workspace import Workspace, WorkspaceNotFound, WorkspaceStore
 
-
 def test_apply_undo_redo_round_trip(messy):
     ws = Workspace(messy, "people.csv")
     ws.apply("trim_whitespace", {"columns": ["name"]})
