@@ -1,15 +1,4 @@
-"""Assemble the static GitHub Pages site.
-
-    python tools/build_site.py            # writes _site/
-    python tools/build_site.py out/dir
-
-The site is index.html plus the files it loads: the front end in static/, the
-datapatch package's .py files (run in the browser by Pyodide) and the sample
-CSV. The Flask server, CLI and tests aren't needed there.
-"""
-
 from __future__ import annotations
-
 import shutil
 import sys
 from pathlib import Path
