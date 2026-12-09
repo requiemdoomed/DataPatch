@@ -1,16 +1,13 @@
 """Command-line use of DataPatch, for scripts and pipelines.
-
 python -m datapatch data.csv                       # profile only
 python -m datapatch data.csv --recipe steps.json   # clean, writes data_cleaned.csv
 python -m datapatch data.csv -r steps.json -o out.csv --quiet
 """
 
 from __future__ import annotations
-
 import argparse
 import sys
 from pathlib import Path
-
 from . import __version__
 from .cleaning import CleaningError
 from .files import read_csv, to_csv_bytes
