@@ -1,14 +1,10 @@
 import json
-
 import pandas as pd
-
 from datapatch.__main__ import main
-
 
 def write(path, text):
     path.write_text(text, encoding="utf-8")
     return path
-
 
 def test_profile_only(tmp_path, capsys):
     data = write(tmp_path / "people.csv", "name,city\n Ann ,toronto\nBob,Toronto\n")
