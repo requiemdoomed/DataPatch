@@ -1,13 +1,4 @@
-"""Cleaning operations for DataPatch.
-
-Every operation takes a DataFrame plus keyword arguments and returns a new
-DataFrame. Inputs are never modified, so any point in a session's history
-can be rebuilt by replaying the steps on top of the original upload. That
-is all undo really is.
-
-Operations that drop rows keep the surviving rows' index labels, so a cleaned
-row can always be traced back to its row in the original data.
-"""
+"""Cleaning operations for DataPatch."""
 
 from __future__ import annotations
 
