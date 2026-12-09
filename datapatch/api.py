@@ -5,9 +5,6 @@ Both front ends call into this module:
 * ``server.py`` wraps it in Flask for ``python app.py``;
 * the GitHub Pages build runs this same package inside the browser with
   Pyodide, and its Web Worker calls :meth:`DataPatchAPI.handle_json`.
-
-Keeping the request handling here means the hosted demo and the local server
-can't drift apart.
 """
 
 from __future__ import annotations
