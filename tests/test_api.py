@@ -1,7 +1,5 @@
 import io
-
 import pandas as pd
-
 
 def upload(client, data: bytes, name: str = "data.csv"):
     return client.post(
@@ -9,7 +7,6 @@ def upload(client, data: bytes, name: str = "data.csv"):
         data={"file": (io.BytesIO(data), name)},
         content_type="multipart/form-data",
     )
-
 
 def test_index_and_static_files_are_served(client):
     page = client.get("/")
@@ -212,5 +209,4 @@ def test_recipe_download_and_apply(client, sample_bytes):
     )
     assert bad.status_code == 400 and "Recipe step 1" in bad.get_json()["error"]
     assert len(client.get(f"/api/workspaces/{second}").get_json()["history"]) == 3
-
     assert client.post(f"/api/workspaces/{second}/recipe", data="nope", content_type="text/plain").status_code == 400
