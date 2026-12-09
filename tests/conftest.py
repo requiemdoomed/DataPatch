@@ -1,13 +1,10 @@
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pytest
-
 from datapatch.server import create_app
 
 SAMPLE = Path(__file__).resolve().parent.parent / "sample_data" / "messy_customers.csv"
-
 
 @pytest.fixture
 def messy() -> pd.DataFrame:
