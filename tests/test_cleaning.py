@@ -9,9 +9,6 @@ from datapatch.cleaning import (
     describe_operation,
     parse_bool,
     parse_number,
-    suggest_category_mapping,
-)
-
 
 def test_parse_number_handles_common_formats():
     assert parse_number("$1,200.50") == 1200.5
