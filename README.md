@@ -1,4 +1,4 @@
-# [DataPatch](https://requiemdoomed.github.io/datapatch/)
+# [DataPatch](https://requiemdoomed.github.io/DataPatch/)
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -10,7 +10,7 @@ don't like, and compare the quality score of the original and cleaned data befor
 Save the steps as a recipe and run them again on next month's file, in the browser or from the
 command line.
 
-**Live demo: <https://requiemdoomed.github.io/datapatch/>** The demo runs the real Python code in your browser, so your data never leaves your device.
+[Click for Live Demo](https://requiemdoomed.github.io/DataPatch/). The demo runs the real Python code in your browser, so your data never leaves your device.
 
 ![DataPatch cleaning the bundled sample dataset](docs/screenshot.png)
 
