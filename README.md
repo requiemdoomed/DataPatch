@@ -10,9 +10,7 @@ don't like, and compare the quality score of the original and cleaned data befor
 Save the steps as a recipe and run them again on next month's file, in the browser or from the
 command line.
 
-**Live demo: <https://your-username.github.io/datapatch/>** (replace `your-username` once you
-have deployed it). The demo runs the real Python code in your browser, so your data never
-leaves your device.
+**Live demo: <https://requiemdoomed.github.io/datapatch/>** The demo runs the real Python code in your browser, so your data never leaves your device.
 
 ![DataPatch cleaning the bundled sample dataset](docs/screenshot.png)
 
@@ -165,4 +163,3 @@ value]` for the page), a `changes` summary, the column profiles, both scores and
 ## License and author
 
 Swayam Shakya, Released under the MIT License. See [LICENSE](LICENSE).
-
