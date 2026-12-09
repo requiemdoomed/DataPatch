@@ -1,8 +1,6 @@
 import json
-
 import pandas as pd
 import pytest
-
 from datapatch.cleaning import CleaningError, NothingToDo
 from datapatch.recipe import RECIPE_VERSION, apply_recipe, make_recipe, parse_recipe
 from datapatch.workspace import Workspace
