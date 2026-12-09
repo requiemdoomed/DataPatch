@@ -5,7 +5,6 @@ from datapatch.cleaning import apply_operation
 from datapatch.files import read_csv
 from datapatch.profiling import inspect_column, profile_frame, quality_score
 
-
 def issue_kinds(profile):
     return {issue["kind"] for issue in profile["issues"]}
 
